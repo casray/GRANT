@@ -1,0 +1,8 @@
+{
+  "cora": [0.0, 0.0, 0.0005],
+  "citeseer": [0.0, 0.0, 0.0],
+  "corafull": [5e-06, 5e-06, 5e-06],
+  "coauthorcs": [0.0, 5e-06, 0.0],
+  "amazonphoto": [0.0, 5e-06, 0.0],
+  "amazoncomputers": [0.0, 0.0, 0.0]
+}
