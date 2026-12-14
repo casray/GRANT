@@ -4,7 +4,7 @@ Code for *GRANT: Granular balls for robust allocation of node-level trust in noi
 
 GRANT splits a frozen, label-free node representation into granular balls (GBG). Inside each ball, the training nodes vote on each other's labels. The votes give every training node a soft target that sets how much of its label to correct and toward which class (NTA). A linear classifier with a noise transition matrix is then trained on these targets.
 
-The code starts from the frozen GraphECL representations `H` that we release, not from raw node attributes. It covers ball generation, target construction, classifier training and hyperparameter selection. The encoder weights are not included.
+The code starts from the frozen GraphECL representations `H` that we release, not from raw node attributes. It covers ball generation, target construction, classifier training and hyperparameter selection. 
 
 ## Files
 
