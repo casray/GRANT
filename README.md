@@ -1,6 +1,6 @@
 # GRANT
 
-Code for *GRANT: Granular ball allocation of node-level trust for noisy-label node classification* (submitted to Information Sciences).
+Code for *GRANT: Granular balls for robust allocation of node-level trust in noisy-label node classification*.
 
 GRANT splits a frozen, label-free node representation into granular balls (GBG). Inside each ball, the training nodes vote on each other's labels. The votes give every training node a soft target that sets how much of its label to correct and toward which class (NTA). A linear classifier with a noise transition matrix is then trained on these targets.
 
